@@ -1,0 +1,372 @@
+{
+  "nav": {
+    "about": "About",
+    "work": "Work",
+    "experience": "Experience",
+    "contact": "Contact",
+    "services": "Services"
+  },
+  "hero": {
+    "kicker": "Cairo, Egypt  /  Available for freelance and full-time",
+    "name": "Ahmed Arafa",
+    "role": "Graphic Designer & Marketing Specialist",
+    "line": "Design with purpose, not trends. Clean. Honest. Impactful.",
+    "cta1": "See my work",
+    "cta2": "Say hello",
+    "tools": [
+      "Photoshop",
+      "Illustrator",
+      "Video",
+      "Ads",
+      "Python"
+    ],
+    "rec": "REC",
+    "badge": "Open to work"
+  },
+  "ticker": [
+    "Graphic design",
+    "Video production",
+    "Social media",
+    "Visual identity",
+    "Online marketing",
+    "Workflow automation"
+  ],
+  "about": {
+    "title": "About",
+    "big": "I design and film the full content cycle, from the script to the final post.",
+    "body": [
+      "I am a graphic designer, video producer, and online marketer with agency, freelance, and in-house experience since 2022. I cover scriptwriting, filming, studio lighting, design, editing, and paid ads.",
+      "I also have web development fundamentals and build desktop tools that automate repetitive operations work.",
+      "I work with one rule: values before money. I want clients to trust the work and the person behind it."
+    ],
+    "facts": [
+      {
+        "label": "Based in",
+        "value": "Cairo, Egypt"
+      },
+      {
+        "label": "Working in",
+        "value": "Arabic and English"
+      },
+      {
+        "label": "Studying",
+        "value": "Cairo University, Faculty of Arts, class of 2028"
+      }
+    ]
+  },
+  "work": {
+    "title": "Selected work",
+    "intro": "Work is sorted by type first, then by industry. Every card is a full project: open it to see every piece on real-life mockups.",
+    "cta": "View all on Behance",
+    "reelTitle": "Showreel",
+    "kicker": "Case files",
+    "all": "All",
+    "pieces": "pieces",
+    "piece": "piece",
+    "open": "Open project",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "of": "of",
+    "client": "Client",
+    "category": "Category",
+    "deliverables": "Deliverables",
+    "moreDrive": "Full folder on Google Drive",
+    "moreBehance": "More on Behance",
+    "viewAll": "Open",
+    "frames": {
+      "phone": "On phone",
+      "poster": "Framed print",
+      "billboard": "On billboard",
+      "browser": "On screen",
+      "plain": "Mockup"
+    },
+    "bbTitle": "Big enough to see from the road",
+    "bbText": "Large-format banners for District 9, shown on billboard frames.",
+    "briefTitle": "The brief",
+    "challenge": "The challenge",
+    "approach": "What I did",
+    "result": "Why it works",
+    "discs": {
+      "social": {
+        "title": "Social media",
+        "text": "Posts, carousels, covers and full monthly feeds."
+      },
+      "brand": {
+        "title": "Branding & campaigns",
+        "text": "Logos, identities and campaign artwork."
+      },
+      "outdoor": {
+        "title": "Outdoor & print",
+        "text": "Billboards, banners, flags and stationery."
+      }
+    },
+    "map": "Find work by type",
+    "byInd": "Filter by industry",
+    "sectionCount": "projects",
+    "industry": "Industry",
+    "type": "Type"
+  },
+  "clients": {
+    "title": "Brands I worked with",
+    "list": [
+      "Brand Stack",
+      "D9",
+      "DED Developments",
+      "Next Development",
+      "Nextrich",
+      "Sama Logistic",
+      "Slice 'N Dice",
+      "STAI",
+      "OBM Education",
+      "Enroll",
+      "AYB",
+      "Pioneers 180"
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "date": "Feb 2026 - Present",
+        "role": "Studio Coordinator, Operations Team",
+        "org": "El-Kheta Educational Platform",
+        "points": [
+          "Run studio operations for recorded lessons for grades 4-12.",
+          "Film lessons, operate the camera, set up the studio, and arrange lighting.",
+          "Handle daily operations tasks inside the platform."
+        ]
+      },
+      {
+        "date": "Nov 2025 - Feb 2026",
+        "role": "Graphic Designer",
+        "org": "MRA, advertising agency",
+        "points": [
+          "Designed social media posts, banners, covers, and thumbnails for agency clients including Brand Stack, D9, DED Developments, Next Development, Nextrich, and Sama Logistic."
+        ]
+      },
+      {
+        "date": "Jan 2025 - Oct 2025",
+        "role": "Online Marketing Lead",
+        "org": "Seraj Bright, modern lighting systems",
+        "points": [
+          "Led the online marketing department: wrote content, designed social media posts, and filmed and photographed products.",
+          "Ran paid ad campaigns and managed online orders.",
+          "Followed up with online customers and the online team, and handled complaints from unhappy customers."
+        ]
+      },
+      {
+        "date": "2022 - Present",
+        "role": "Freelance Graphic Designer",
+        "org": "Remote",
+        "points": [
+          "Designed social media posts and ads for clients, including a Kuwait-based restaurant and the finance creator Wael Elsolouki.",
+          "Designed visual identities for startups, including Slice 'N Dice and STAI."
+        ]
+      },
+      {
+        "date": "Nov 2022 - Jul 2024",
+        "role": "Marketing Team Lead (Volunteer)",
+        "org": "Sultanate of Granada, environmental and heritage entertainment project",
+        "points": [
+          "Joined the project before it launched and led the marketing team.",
+          "Wrote scripts, designed banners, directed presenters on set, operated the camera, supervised voice-over, and managed work from filming through editing."
+        ]
+      }
+    ]
+  },
+  "project": {
+    "title": "Side project",
+    "name": "ELKHETA ORGANIZER",
+    "meta": "Windows desktop tool, Python / Tkinter",
+    "body": [
+      "A Windows automation tool with three tabs: create folders from names, calculate teachers' raw video minutes, and organize lesson videos by course and teacher using their plans, including homework-question and pop-up-question videos. It can set up each course and its teachers automatically.",
+      "Developed with AI assistance. I defined the problem, designed the solution, tested it, and reviewed it. The tool previews changes before they happen, supports undo and copy mode, keeps operation logs, and prevents overwriting. I also prepared a user guide, a management safety brief, and a demo video."
+    ]
+  },
+  "skills": {
+    "title": "Skills and learning",
+    "skills": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Camera operation and studio lighting",
+      "Scriptwriting and storyboarding",
+      "On-set and voice-over direction",
+      "Video editing (working knowledge)",
+      "Media buying (paid social)",
+      "Python (Tkinter) and workflow automation",
+      "Excel reporting"
+    ],
+    "coursesTitle": "Courses",
+    "courses": [
+      "Realistic Composition (Badr Diab)",
+      "Photoshop (Yanfaa)",
+      "Full-Stack Web Development, CS50-based (Abdelrahman Gamal), 2023",
+      "Front-End Development (Abdelrahman Alaa)"
+    ],
+    "volTitle": "Volunteering",
+    "vol": [
+      "OBM Education",
+      "Enroll Team (Season 2 social media designs)",
+      "AYB",
+      "Pioneers 180 (Season 4 social media designs)"
+    ]
+  },
+  "contact": {
+    "title": "Let's work together",
+    "big": "Have a project in mind?",
+    "email": "Email me",
+    "formName": "Your name",
+    "formEmail": "Your email",
+    "formMsg": "Tell me about your project",
+    "formSend": "Send",
+    "formOk": "Thank you. I will reply soon.",
+    "formErr": "Something went wrong. Please email me directly.",
+    "pick": "What do you need?",
+    "chips": [
+      "Social media",
+      "Branding",
+      "Video",
+      "Ads",
+      "Something else"
+    ],
+    "subject": "Project inquiry",
+    "mailText": "Start the email",
+    "hint": "Pick one and your email app opens with the subject filled in."
+  },
+  "footer": "Designed with purpose.",
+  "top": "Back to top",
+  "stats": [
+    {
+      "value": "clients",
+      "label": "Clients who trusted me"
+    },
+    {
+      "value": "pieces",
+      "label": "Designs in these case files"
+    },
+    {
+      "value": "2022",
+      "label": "Designing since"
+    },
+    {
+      "value": "3 in 1",
+      "label": "Design, video, marketing"
+    }
+  ],
+  "services": {
+    "title": "What I can do for you",
+    "items": [
+      {
+        "title": "Social media design",
+        "text": "Posts, carousels, covers and a visual system that holds together for months."
+      },
+      {
+        "title": "Visual identity",
+        "text": "Logo, colours and type for startups, with a simple guide."
+      },
+      {
+        "title": "Video and photo",
+        "text": "Script, shoot, light and edit short videos and product photos."
+      },
+      {
+        "title": "Ads and marketing",
+        "text": "Paid social campaigns, content plans and follow-up with customers."
+      },
+      {
+        "title": "Workflow tools",
+        "text": "Small desktop tools that remove repetitive operations work."
+      }
+    ]
+  },
+  "skillsViz": {
+    "title": "Tools and skills",
+    "groups": [
+      {
+        "name": "Design",
+        "tags": [
+          {
+            "name": "Adobe Photoshop",
+            "level": 5
+          },
+          {
+            "name": "Adobe Illustrator",
+            "level": 4
+          },
+          {
+            "name": "Social media systems",
+            "level": 5
+          },
+          {
+            "name": "Visual identity",
+            "level": 4
+          }
+        ]
+      },
+      {
+        "name": "Video and studio",
+        "tags": [
+          {
+            "name": "Camera operation",
+            "level": 4
+          },
+          {
+            "name": "Studio lighting",
+            "level": 4
+          },
+          {
+            "name": "Scriptwriting",
+            "level": 4
+          },
+          {
+            "name": "Video editing",
+            "level": 3
+          }
+        ]
+      },
+      {
+        "name": "Marketing",
+        "tags": [
+          {
+            "name": "Paid social ads",
+            "level": 4
+          },
+          {
+            "name": "Content writing",
+            "level": 4
+          },
+          {
+            "name": "Customer follow-up",
+            "level": 4
+          }
+        ]
+      },
+      {
+        "name": "Code and automation",
+        "tags": [
+          {
+            "name": "Python (Tkinter)",
+            "level": 3
+          },
+          {
+            "name": "Workflow tools",
+            "level": 4
+          },
+          {
+            "name": "Excel reporting",
+            "level": 3
+          },
+          {
+            "name": "Web basics",
+            "level": 3
+          }
+        ]
+      }
+    ],
+    "levelNote": "Dots show how often I use each skill, not a test score."
+  },
+  "logos": {
+    "title": "Brands I have designed for",
+    "note": "Each logo belongs to its client."
+  }
+}

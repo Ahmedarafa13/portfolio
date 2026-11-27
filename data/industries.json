@@ -1,0 +1,54 @@
+{
+  "industries": [
+    {
+      "key": "real",
+      "en": "Real estate & retail",
+      "ar": "عقارات وتجزئة"
+    },
+    {
+      "key": "beauty",
+      "en": "Beauty & e-commerce",
+      "ar": "جمال وتجارة إلكترونية"
+    },
+    {
+      "key": "logistics",
+      "en": "Logistics",
+      "ar": "لوجستيات"
+    },
+    {
+      "key": "marketing",
+      "en": "Marketing agency",
+      "ar": "شركة تسويق"
+    },
+    {
+      "key": "education",
+      "en": "Education & community",
+      "ar": "تعليم ومجتمع"
+    },
+    {
+      "key": "environment",
+      "en": "Environment",
+      "ar": "بيئة"
+    },
+    {
+      "key": "general",
+      "en": "Mixed",
+      "ar": "متنوع"
+    },
+    {
+      "key": "food",
+      "en": "Restaurants & food",
+      "ar": "مطاعم وأكل"
+    },
+    {
+      "key": "tech",
+      "en": "Technology",
+      "ar": "تكنولوجيا"
+    },
+    {
+      "key": "culture",
+      "en": "Culture & entertainment",
+      "ar": "ثقافة وترفيه"
+    }
+  ]
+}

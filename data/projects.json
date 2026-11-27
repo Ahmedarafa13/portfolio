@@ -1,0 +1,1596 @@
+{
+  "projects": [
+    {
+      "id": "d9-outdoor",
+      "client": "District 9 Outdoor",
+      "frame": "billboard",
+      "folder": "https://drive.google.com/drive/folders/1P7WCEQW6tktirc3ILREqhZt6qUIvmRFD",
+      "tint": "#9e6a8a",
+      "name": {
+        "en": "District 9 Outdoor",
+        "ar": "District 9 Outdoor"
+      },
+      "desc": {
+        "en": "Seven large-format banners for District 9: welcome, partner logos, Carrefour arrival and more. Shown here on billboard frames.",
+        "ar": "سبع لوحات إعلانية كبيرة لـ District 9: ترحيب وشعارات الشركاء ووصول كارفور وغيرها، معروضة هنا على لوحات طرق."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/d9-outdoor/01.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/02.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/03.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/04.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/05.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/06.webp",
+          "w": 1024,
+          "h": 256
+        },
+        {
+          "src": "/assets/img/p/d9-outdoor/07.webp",
+          "w": 1024,
+          "h": 204
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Outdoor work is seen for two seconds, from far away, by people who are driving or walking. There is no room for small text or busy layouts.",
+          "approach": "I kept each banner to one idea: a welcome, the partner logos, the arrival of a big brand. Wide compositions, big type and strong contrast in the district's colours.",
+          "result": "The message survives distance and speed, and the banners feel like part of the same campaign as the social posts."
+        },
+        "ar": {
+          "challenge": "الإعلان في الشارع بيتشاف لثانيتين ومن بعيد، وناس ماشية أو سايقة. مفيش مكان لخط صغير أو تصميم زحمة.",
+          "approach": "خليت كل لافتة فيها فكرة واحدة: ترحيب، أو لوجوهات الشركاء، أو وصول براند كبير. تكوين عريض وخط كبير وتباين قوي بألوان المول.",
+          "result": "الرسالة بتوصل مع المسافة والسرعة، واللافتات شكلها من نفس حملة السوشيال."
+        }
+      },
+      "disc": "outdoor",
+      "ind": "real"
+    },
+    {
+      "id": "brandstack",
+      "client": "Brand Stack",
+      "frame": "phone",
+      "folder": "https://drive.google.com/drive/folders/1ThSO4YOoz4TfM0bWwbRYQpzoHl-9_Cf6",
+      "tint": "#473151",
+      "name": {
+        "en": "Brand Stack",
+        "ar": "Brand Stack"
+      },
+      "desc": {
+        "en": "A marketing agency's social presence: single posts, carousels, a Ramadan post, a holiday post and a LinkedIn cover, designed over three months.",
+        "ar": "هوية سوشيال ميديا كاملة لشركة تسويق: بوستات وكاروسيل ورمضان وكريسماس وغلاف لينكدإن على مدار ثلاثة شهور."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/brandstack/01.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/02.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/03.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/04.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/05.webp",
+          "w": 1000,
+          "h": 1778
+        },
+        {
+          "src": "/assets/img/p/brandstack/06.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/07.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/08.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/09.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/10.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/11.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/12.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/13.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/14.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/15.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/16.webp",
+          "w": 1600,
+          "h": 400,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/brandstack/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/18.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/19.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/20.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/21.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/22.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/23.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/24.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/25.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/26.webp",
+          "w": 1000,
+          "h": 1778
+        },
+        {
+          "src": "/assets/img/p/brandstack/27.webp",
+          "w": 1000,
+          "h": 1778
+        },
+        {
+          "src": "/assets/img/p/brandstack/28.webp",
+          "w": 1000,
+          "h": 1778
+        },
+        {
+          "src": "/assets/img/p/brandstack/29.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/30.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/31.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/32.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/33.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/34.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/35.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/36.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/37.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/38.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/39.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/40.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/41.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/42.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/43.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/44.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/45.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/46.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/47.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/48.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/49.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/brandstack/50.webp",
+          "w": 1000,
+          "h": 1250
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A marketing agency has to look like it knows marketing, every day, on every platform. Its own feed was competing with hundreds of agencies that all sound the same.",
+          "approach": "I built a bold purple system with statues and sports metaphors as the recurring visual idea, so the strategy posts feel like a brand and not a template. Carousels teach one point per slide. Seasonal posts, a Ramadan post and a LinkedIn cover reuse the same rules.",
+          "result": "The feed reads as one voice. A visitor can tell in a few seconds that the agency is organized and has a point of view."
+        },
+        "ar": {
+          "challenge": "شركة تسويق لازم تبان إنها فاهمة تسويق كل يوم وعلى كل منصة، وصفحتها بتنافس مئات الشركات اللي كلامهم شبه بعض.",
+          "approach": "بنيت نظام بنفسجي جريء، وفكرة بصرية متكررة بتمثال ومصطلحات الرياضة، علشان بوستات الاستراتيجية تحس إنها براند مش قالب. الكاروسيل بيشرح نقطة واحدة في كل سلايد. وبوستات المواسم زي رمضان وغلاف لينكدإن ماشيين بنفس القواعد.",
+          "result": "الصفحة بتتقرا بصوت واحد. اللي يزورها يحس في ثواني إن الشركة منظمة وعندها وجهة نظر."
+        }
+      },
+      "disc": "social",
+      "ind": "marketing"
+    },
+    {
+      "id": "d9",
+      "client": "District 9",
+      "frame": "poster",
+      "folder": "https://drive.google.com/drive/folders/1P7WCEQW6tktirc3ILREqhZt6qUIvmRFD",
+      "tint": "#584853",
+      "name": {
+        "en": "District 9",
+        "ar": "District 9"
+      },
+      "desc": {
+        "en": "Launch and seasonal campaign for a new retail district: offers, partner announcements, Christmas and New Year posts, a carousel and a Facebook cover.",
+        "ar": "حملات إطلاق ومواسم لمول جديد: عروض وإعلانات شركاء وكريسماس ورأس السنة وكاروسيل وغلاف فيسبوك."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/d9/01.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/02.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/d9/03.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/04.webp",
+          "w": 1000,
+          "h": 439,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/d9/05.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/06.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/07.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/08.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/09.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/10.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/11.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/12.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/13.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/14.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/15.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/16.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/18.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/19.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/d9/20.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/d9/21.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/d9/22.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/23.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/24.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/d9/25.webp",
+          "w": 1000,
+          "h": 439,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A new retail district needs to feel big and alive before it is finished, and speak to families, shoppers and brand partners at once.",
+          "approach": "I used one purple and gold look across offers, partner news, Christmas and New Year, and gave every post a single clear message. Arabic headlines in colloquial Egyptian sit large so they work in a fast feed.",
+          "result": "Offers, events and announcements look like they come from the same place, which helps people recognize the district's name and take the posts seriously."
+        },
+        "ar": {
+          "challenge": "مول جديد لازم يبان كبير وحي قبل ما يخلص، ويكلم العيلات والمتسوقين وشركاء البراندات في نفس الوقت.",
+          "approach": "استخدمت شكل واحد بنفسجي وذهبي في العروض وأخبار الشركاء والكريسماس ورأس السنة، وكل بوست فيه رسالة واحدة واضحة. العناوين بالعامية المصرية كبيرة علشان تتقرا بسرعة في الفيد.",
+          "result": "العروض والفعاليات والإعلانات بتبان إنها طالعة من نفس المكان، وده بيساعد الناس تتعرف على اسم المول وياخدوا البوستات بجدية."
+        }
+      },
+      "disc": "social",
+      "ind": "real"
+    },
+    {
+      "id": "nextrich",
+      "client": "Nextrich",
+      "frame": "phone",
+      "folder": "https://drive.google.com/drive/folders/1wi0n4uAO00gTIaBdG9psvSZTAwO5UBu6",
+      "tint": "#ae787c",
+      "name": {
+        "en": "Nextrich",
+        "ar": "Nextrich"
+      },
+      "desc": {
+        "en": "Skincare e-commerce: product posts, a Black Friday run, routines, feedback templates, covers and a product catalog.",
+        "ar": "متجر عناية بالبشرة: بوستات منتجات وعروض بلاك فرايداي وروتين وقوالب آراء عملاء وأغلفة وكتالوج."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/nextrich/01.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/02.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/03.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/04.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/05.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/06.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/07.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/08.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/09.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/10.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/11.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/12.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/13.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/14.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/15.webp",
+          "w": 1000,
+          "h": 707,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/nextrich/16.webp",
+          "w": 1000,
+          "h": 1778
+        },
+        {
+          "src": "/assets/img/p/nextrich/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/18.webp",
+          "w": 1600,
+          "h": 702,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/nextrich/19.webp",
+          "w": 1000,
+          "h": 1000,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/nextrich/20.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/21.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/22.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/23.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/24.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/25.webp",
+          "w": 1600,
+          "h": 702,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/nextrich/26.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/27.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/28.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/29.webp",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "src": "/assets/img/p/nextrich/30.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/31.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/32.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/33.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/34.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/35.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/36.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/37.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/38.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/39.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/40.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/41.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextrich/42.webp",
+          "w": 1000,
+          "h": 1250
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Skincare is crowded and customers cannot judge a product from a bottle. The brand needed to explain what to use and when, and still look desirable.",
+          "approach": "I paired soft pink product scenes with clear routine steps, bundle explanations and Black Friday offers, so the shopper learns and sees the price logic in one post. Feedback templates, covers and a catalog use the same look.",
+          "result": "The shop feels cared for and easy to understand, from the first post to the catalog."
+        },
+        "ar": {
+          "challenge": "مجال العناية بالبشرة زحمة، والعميل مش بيقدر يحكم على منتج من الإزازة. البراند كان محتاج يشرح يستخدم إيه ومتى، ويفضل شكله جذاب.",
+          "approach": "جمعت مشاهد منتجات بالروز الهادي مع خطوات روتين واضحة وشرح الباندل وعروض بلاك فرايداي، فالعميل يتعلم ويفهم منطق السعر في بوست واحد. قوالب آراء العملاء والأغلفة والكتالوج بنفس الشكل.",
+          "result": "المتجر شكله متعتني بيه وسهل يتفهم، من أول بوست لحد الكتالوج."
+        }
+      },
+      "disc": "social",
+      "ind": "beauty"
+    },
+    {
+      "id": "ded",
+      "client": "DED Developments",
+      "frame": "poster",
+      "folder": "https://drive.google.com/drive/folders/1vhH1YL66JRHVutD7K-4jcC9FPvbRhuW7",
+      "tint": "#4a596c",
+      "name": {
+        "en": "DED Developments",
+        "ar": "DED Developments"
+      },
+      "desc": {
+        "en": "Social launch for a commercial project in Upper Egypt: building visuals, investment messages, hiring post, covers and a monthly calendar.",
+        "ar": "حملة سوشيال لمشروع تجاري في الصعيد: صور المبنى ورسائل الاستثمار وإعلان توظيف وأغلفة وتقويم شهري."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/ded/01.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/02.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/03.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/04.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/05.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/06.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/07.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/08.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/09.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/10.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/11.webp",
+          "w": 1000,
+          "h": 439,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/ded/12.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/13.webp",
+          "w": 1000,
+          "h": 1333
+        },
+        {
+          "src": "/assets/img/p/ded/14.webp",
+          "w": 1000,
+          "h": 250,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/ded/15.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/ded/16.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/ded/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/ded/18.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/ded/19.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/ded/20.webp",
+          "w": 1000,
+          "h": 1250
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A commercial project in Upper Egypt had to convince investors and shop owners that a modern, well planned building was worth choosing over the old market model.",
+          "approach": "I led with the architecture itself: the building photographed large, with short Egyptian Arabic lines that answer one investor question each, like location, floors and working hours. A calm navy and white look keeps it serious.",
+          "result": "The project looks credible and clear. Each post makes one argument, and the covers and calendar keep the pages consistent."
+        },
+        "ar": {
+          "challenge": "مشروع تجاري في الصعيد كان لازم يقنع المستثمرين وأصحاب المحلات إن مبنى حديث ومخطط كويس أحسن من نظام السوق القديم.",
+          "approach": "خليت المبنى نفسه هو البطل: صورته كبيرة، ومعاها جمل قصيرة بالمصري كل واحدة بتجاوب على سؤال مستثمر، زي الموقع والأدوار وساعات الشغل. ألوان كحلي وأبيض هادية علشان الشكل يبان جاد.",
+          "result": "المشروع شكله موثوق وواضح. كل بوست بيقول حجة واحدة، والأغلفة والتقويم بيخلوا الصفحات متناسقة."
+        }
+      },
+      "disc": "social",
+      "ind": "real"
+    },
+    {
+      "id": "sama",
+      "client": "Sama Logistic",
+      "frame": "phone",
+      "folder": "https://drive.google.com/drive/folders/1f8AtZalSFWS6J-uwr8vfJYX5t4QSp17h",
+      "tint": "#677693",
+      "name": {
+        "en": "Sama Logistic",
+        "ar": "Sama Logistic"
+      },
+      "desc": {
+        "en": "Social media for a trucking and port logistics company: service posts, carousels, a profile picture and covers.",
+        "ar": "سوشيال ميديا لشركة نقل ولوجستيات للموانئ: بوستات خدمات وكاروسيل وصورة بروفايل وأغلفة."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/sama/01.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/02.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/03.webp",
+          "w": 1600,
+          "h": 702,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/sama/04.webp",
+          "w": 1600,
+          "h": 400,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/sama/05.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/06.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/07.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/08.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/09.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/10.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/11.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/12.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/13.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/14.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/15.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/16.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/18.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/19.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/20.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/21.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/22.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/23.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/24.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/25.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/26.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/27.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/28.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/29.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/30.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/31.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/32.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/sama/33.webp",
+          "w": 1000,
+          "h": 1250
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Logistics is a service nobody can see. A trucking company has to look reliable, organized and present in every port.",
+          "approach": "I used dark, strong imagery of ships, trucks and ports with big colloquial Arabic lines about the promises that matter to a client: safe transport, 24-hour follow-up, paperwork handled, flexible loading time. Carousels explain services step by step.",
+          "result": "A service that is hard to picture becomes something clear and trustworthy on the feed."
+        },
+        "ar": {
+          "challenge": "اللوجستيات خدمة محدش بيشوفها. شركة نقل لازم تبان موثوقة ومنظمة وموجودة في كل ميناء.",
+          "approach": "استخدمت صور قوية وغامقة للسفن والشاحنات والموانئ، ومعاها جمل كبيرة بالمصري عن الوعود اللي تهم العميل: نقل آمن، متابعة 24 ساعة، الورق متظبط، وساعات تحميل مرنة. والكاروسيل بيشرح الخدمات خطوة خطوة.",
+          "result": "خدمة صعب تتخيلها بقت حاجة واضحة وتتثق فيها على الفيد."
+        }
+      },
+      "disc": "social",
+      "ind": "logistics"
+    },
+    {
+      "id": "nextdev",
+      "client": "Next Development",
+      "frame": "poster",
+      "folder": "https://drive.google.com/drive/folders/1xt0S_vCNz3SIyj-Rmcxe4EcT6aMfyp5W",
+      "tint": "#353845",
+      "name": {
+        "en": "Next Development",
+        "ar": "Next Development"
+      },
+      "desc": {
+        "en": "Brand voice for a real estate developer: retail, medical and residential messages, year-end posts and a cover.",
+        "ar": "صوت البراند لشركة تطوير عقاري: رسائل تجارية وطبية وسكنية وبوستات نهاية السنة وغلاف."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/nextdev/01.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/02.webp",
+          "w": 1000,
+          "h": 439,
+          "f": "browser"
+        },
+        {
+          "src": "/assets/img/p/nextdev/03.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/04.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/05.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/06.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/07.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/08.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/09.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/10.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/11.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/12.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/13.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/14.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/15.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/16.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/17.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/18.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/19.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/20.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/21.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/22.webp",
+          "w": 1000,
+          "h": 1250
+        },
+        {
+          "src": "/assets/img/p/nextdev/23.webp",
+          "w": 1000,
+          "h": 1250
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A developer's social pages need to show scale and trust without relying on finished buildings or flashy renders.",
+          "approach": "I wrote short confident lines, like building landmarks and not just projects, and set them in a clean dark layout with plenty of space. Retail, medical and residential each get their own tone inside the same system. Year-end posts and a cover close the set.",
+          "result": "The pages feel steady and professional, which matches the message a developer wants clients and partners to take away."
+        },
+        "ar": {
+          "challenge": "صفحات شركة تطوير عقاري لازم تبين الحجم والثقة من غير ما تعتمد على مباني خلصت أو رندرات مبهرة.",
+          "approach": "كتبت جمل قصيرة واثقة، زي بناء معالم مش مشاريع بس، وحطيتها في تصميم غامق نضيف بمساحات فاضية كتير. التجاري والطبي والسكني كل واحد له نبرته جوه نفس النظام. وبوستات نهاية السنة والغلاف بيقفلوا المجموعة.",
+          "result": "الصفحات شكلها ثابت ومحترف، وده نفس الانطباع اللي الشركة عايزاه عند العملاء والشركاء."
+        }
+      },
+      "disc": "social",
+      "ind": "real"
+    },
+    {
+      "id": "sama-print",
+      "client": "Sama Print & Outdoor",
+      "frame": "poster",
+      "folder": "https://drive.google.com/drive/folders/1f8AtZalSFWS6J-uwr8vfJYX5t4QSp17h",
+      "tint": "#c5c9cf",
+      "name": {
+        "en": "Sama Print & Outdoor",
+        "ar": "Sama Print & Outdoor"
+      },
+      "desc": {
+        "en": "Flags, a table flag, business card and envelope for Sama Logistic, with the mockups used to present them.",
+        "ar": "أعلام وعلم طاولة وكارت وظرف لـ Sama Logistic مع المحاكاة المستخدمة لعرضها."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/sama-print/01.webp",
+          "w": 1000,
+          "h": 750,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/02.webp",
+          "w": 1000,
+          "h": 714,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/03.webp",
+          "w": 640,
+          "h": 1632,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/04.webp",
+          "w": 1000,
+          "h": 667,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/05.webp",
+          "w": 736,
+          "h": 1408,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/06.webp",
+          "w": 640,
+          "h": 1632,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/07.webp",
+          "w": 640,
+          "h": 1632,
+          "f": "plain"
+        },
+        {
+          "src": "/assets/img/p/sama-print/08.webp",
+          "w": 1000,
+          "h": 3499,
+          "f": "poster"
+        },
+        {
+          "src": "/assets/img/p/sama-print/09.webp",
+          "w": 1000,
+          "h": 555,
+          "f": "poster"
+        },
+        {
+          "src": "/assets/img/p/sama-print/10.webp",
+          "w": 1000,
+          "h": 1483,
+          "f": "poster"
+        },
+        {
+          "src": "/assets/img/p/sama-print/11.webp",
+          "w": 1000,
+          "h": 691,
+          "f": "poster"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "The brand also appears in the real world: at the port gate, on a table, in an envelope. Print has to look like the social pages, not a separate company.",
+          "approach": "I adapted the logo and colours to a feather flag, a table flag, a business card and an envelope, and prepared the mockups to check proportions before anything is printed.",
+          "result": "Every touchpoint carries the same identity, so a client who sees the flag and then the Facebook page recognizes one company."
+        },
+        "ar": {
+          "challenge": "البراند بيظهر كمان في الواقع: على بوابة الميناء وعلى الترابيزة وفي الظرف. المطبوعات لازم تبان من نفس صفحات السوشيال مش شركة تانية.",
+          "approach": "طبقت اللوجو والألوان على علم طويل وعلم ترابيزة وكارت وظرف، وجهزت موك أب أراجع بيه المقاسات قبل الطباعة.",
+          "result": "كل نقطة تماس بتحمل نفس الهوية، فالعميل اللي يشوف العلم وبعدين صفحة فيسبوك يعرف إنها شركة واحدة."
+        }
+      },
+      "disc": "outdoor",
+      "ind": "logistics"
+    },
+    {
+      "id": "slice",
+      "client": "Slice 'N Dice",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#995635",
+      "name": {
+        "en": "Slice 'N Dice",
+        "ar": "Slice 'N Dice"
+      },
+      "desc": {
+        "en": "Visual identity for a pizza startup.",
+        "ar": "هوية بصرية لشركة ناشئة للبيتزا."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/slice/01.webp",
+          "w": 808,
+          "h": 632,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A new pizza startup has to look appetizing and memorable before it has a single customer.",
+          "approach": "I built the mark from a pizza slice and dice pips, a playful idea that fits the name, and paired it with fire and oven photography.",
+          "result": "The name and the logo explain each other, so the brand is easy to remember."
+        },
+        "ar": {
+          "challenge": "شركة بيتزا جديدة لازم تبان شهية ومش بتتنسى قبل ما يبقى عندها أول عميل.",
+          "approach": "عملت العلامة من شريحة بيتزا ونقط زهر الطاولة، فكرة لعبية على الاسم، مع صور نار وفرن.",
+          "result": "الاسم واللوجو بيشرحوا بعض، فالبراند سهل يتحفظ."
+        }
+      },
+      "disc": "brand",
+      "ind": "food"
+    },
+    {
+      "id": "stai",
+      "client": "STAI",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#56239f",
+      "name": {
+        "en": "STAI",
+        "ar": "STAI"
+      },
+      "desc": {
+        "en": "Visual identity for a startup.",
+        "ar": "هوية بصرية لشركة ناشئة."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/stai/01.webp",
+          "w": 404,
+          "h": 316,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A startup logo has to work as a tiny app icon and as a big sign.",
+          "approach": "I drew interlocking rounded forms with small connection points, in green on purple, to suggest technology and teamwork.",
+          "result": "A simple mark that stays clear at any size."
+        },
+        "ar": {
+          "challenge": "لوجو شركة ناشئة لازم يشتغل كأيقونة صغيرة وكلافتة كبيرة.",
+          "approach": "رسمت أشكال مستديرة متداخلة بنقط اتصال صغيرة، أخضر على بنفسجي، علشان توحي بالتكنولوجيا والتعاون.",
+          "result": "علامة بسيطة بتفضل واضحة في أي مقاس."
+        }
+      },
+      "disc": "brand",
+      "ind": "tech"
+    },
+    {
+      "id": "lostcity",
+      "client": "The Lost City",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#451c1a",
+      "name": {
+        "en": "The Lost City",
+        "ar": "The Lost City"
+      },
+      "desc": {
+        "en": "Campaign artwork, a journey of searching for the self.",
+        "ar": "تصميم حملة عن رحلة البحث عن الذات."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/lostcity/01.webp",
+          "w": 808,
+          "h": 632,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A campaign about searching for the self needs mood before words.",
+          "approach": "I used a single figure facing a glowing old city, deep reds and bilingual title type, so the idea lands before anyone reads.",
+          "result": "A poster that feels like a story."
+        },
+        "ar": {
+          "challenge": "حملة عن البحث عن الذات محتاجة إحساس قبل الكلام.",
+          "approach": "استخدمت شخص واحد قدام مدينة قديمة منوّرة، وأحمر غامق وعنوان بلغتين، علشان الفكرة توصل قبل ما حد يقرا.",
+          "result": "بوستر إحساسه حكاية."
+        }
+      },
+      "disc": "brand",
+      "ind": "culture"
+    },
+    {
+      "id": "social-vol1",
+      "client": "Social Media Designs Vol. 1",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#35314a",
+      "name": {
+        "en": "Social Media Designs Vol. 1",
+        "ar": "Social Media Designs Vol. 1"
+      },
+      "desc": {
+        "en": "A collection of social media designs, covers and layouts from my Behance.",
+        "ar": "مجموعة تصميمات سوشيال ميديا من البيهانس."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/social-vol1/01.webp",
+          "w": 404,
+          "h": 316,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Social media designs are often judged one post at a time, but clients buy a consistent look.",
+          "approach": "I collected layouts for different business types in one set, with a showcase that shows how the posts work as a series.",
+          "result": "It shows range and consistency in one view."
+        },
+        "ar": {
+          "challenge": "تصميمات السوشيال غالبًا بتتحكم عليها بوست بوست، لكن العميل بيشتري شكل متناسق.",
+          "approach": "جمعت تصميمات لأنواع شغل مختلفة في مجموعة واحدة، وعرض بيبين إزاي البوستات شغالة كسلسلة.",
+          "result": "بتبين التنوع والتناسق في نظرة واحدة."
+        }
+      },
+      "disc": "social",
+      "ind": "general"
+    },
+    {
+      "id": "enroll",
+      "client": "Enroll, Season 2",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#4c3543",
+      "name": {
+        "en": "Enroll, Season 2",
+        "ar": "Enroll, Season 2"
+      },
+      "desc": {
+        "en": "Volunteer work: more than 25 social media designs for Enroll's second season.",
+        "ar": "عمل تطوعي: أكتر من 25 تصميم سوشيال ميديا للموسم التاني من Enroll."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/enroll/01.webp",
+          "w": 404,
+          "h": 316,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Volunteer teams need a lot of content fast, and it still has to look like one program.",
+          "approach": "I designed more than 25 posts for season two with a torn-paper, orange and white style that carries the energy of the event.",
+          "result": "The program has a recognizable look across the whole season."
+        },
+        "ar": {
+          "challenge": "الفرق التطوعية بتحتاج محتوى كتير بسرعة، ولازم يفضل شكله برنامج واحد.",
+          "approach": "صممت أكتر من 25 بوست للموسم التاني بأسلوب ورق ممزق وبرتقالي وأبيض بيعبر عن طاقة الحدث.",
+          "result": "البرنامج بقى له شكل معروف طول الموسم."
+        }
+      },
+      "disc": "social",
+      "ind": "education"
+    },
+    {
+      "id": "pioneers",
+      "client": "Pioneers 180, Season 4",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#33392e",
+      "name": {
+        "en": "Pioneers 180, Season 4",
+        "ar": "Pioneers 180, Season 4"
+      },
+      "desc": {
+        "en": "Volunteer work: more than 40 social media designs for Pioneers 180, season 4.",
+        "ar": "عمل تطوعي: أكتر من 40 تصميم سوشيال ميديا لـ Pioneers 180 الموسم الرابع."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/pioneers/01.webp",
+          "w": 404,
+          "h": 316,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "A season with many speakers and sessions needs a fast, repeatable template that still keeps each person visible.",
+          "approach": "I designed more than 40 posts for season four on a dark base with yellow accents and one clear slot for the speaker.",
+          "result": "Announcements stay quick to produce and easy to recognize."
+        },
+        "ar": {
+          "challenge": "موسم فيه متحدثين وجلسات كتير محتاج قالب سريع يتكرر ويخلي كل شخص ظاهر.",
+          "approach": "صممت أكتر من 40 بوست للموسم الرابع على خلفية غامقة بلمسات صفراء ومكان واضح لصورة المتحدث.",
+          "result": "الإعلانات بتتعمل بسرعة وبتتعرف من أول نظرة."
+        }
+      },
+      "disc": "social",
+      "ind": "education"
+    },
+    {
+      "id": "sustain",
+      "client": "Sustainability project",
+      "frame": "browser",
+      "folder": null,
+      "behance": true,
+      "tint": "#406449",
+      "name": {
+        "en": "Sustainability project",
+        "ar": "Sustainability project"
+      },
+      "desc": {
+        "en": "Social media and ads for a sustainability project.",
+        "ar": "سوشيال ميديا وإعلانات لمشروع استدامة."
+      },
+      "pieces": [
+        {
+          "src": "/assets/img/p/sustain/01.webp",
+          "w": 808,
+          "h": 632,
+          "f": "browser"
+        }
+      ],
+      "brief": {
+        "en": {
+          "challenge": "Sustainability is a serious topic that people scroll past when it looks like a lecture.",
+          "approach": "I used green, friendly shapes and plain Arabic so each post teaches one idea about the project.",
+          "result": "The topic feels close and easy to share."
+        },
+        "ar": {
+          "challenge": "الاستدامة موضوع مهم لكن الناس بتعدي عليه لو شكله محاضرة.",
+          "approach": "استخدمت أخضر وأشكال ودودة وعربي بسيط علشان كل بوست يشرح فكرة واحدة عن المشروع.",
+          "result": "الموضوع بيحس إنه قريب وسهل يتشارك."
+        }
+      },
+      "disc": "social",
+      "ind": "environment"
+    }
+  ]
+}
