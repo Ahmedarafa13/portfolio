@@ -236,6 +236,8 @@
       '<a class="mail rv" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a>' +
       '<div class="social rv"><a class="btn mag" href="' + esc(safeUrl(s.behance)) + '" target="_blank" rel="noopener noreferrer">Behance</a>' +
       '<a class="btn mag" href="' + esc(safeUrl(s.linkedin)) + '" target="_blank" rel="noopener noreferrer">LinkedIn</a>' +
+      '<a class="btn mag" href="https://wa.me/201063860399" target="_blank" rel="noopener noreferrer">WhatsApp</a>' +
+      '<a class="btn mag" href="https://www.facebook.com/Ahmed.Elboss.13" target="_blank" rel="noopener noreferrer">Facebook</a>' +
       '<a class="btn mag" href="' + esc(safeUrl(s.instagram)) + '" target="_blank" rel="noopener noreferrer">Instagram</a></div>' +
       '<form class="cf rv" id="cf" ' + (s.formEndpoint ? '' : 'hidden') + ' novalidate><label>' + esc(t.contact.formName) + '<input name="name" required autocomplete="name" maxlength="120"></label>' +
       '<label>' + esc(t.contact.formEmail) + '<input name="email" type="email" required autocomplete="email" maxlength="160"></label>' +
